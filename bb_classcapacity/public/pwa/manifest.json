@@ -1,0 +1,21 @@
+{
+  "name": "BB Academy Class Capacity",
+  "short_name": "Class Capacity",
+  "description": "Classrooms, benches, seats and which class uses each room",
+  "id": "/class-capacity",
+  "start_url": "/class-capacity",
+  "scope": "/class-capacity",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#2563EB",
+  "theme_color": "#2563EB",
+  "icons": [
+    { "src": "/assets/bb_classcapacity/pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/bb_classcapacity/pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/bb_classcapacity/pwa/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Timetable", "url": "/class-capacity/timetable" },
+    { "name": "Students", "url": "/class-capacity/students" }
+  ]
+}

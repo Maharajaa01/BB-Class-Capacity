@@ -1,0 +1,22 @@
+{
+  "name": "bb-classcapacity-ui",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=/assets/bb_classcapacity/frontend/"
+  },
+  "dependencies": {
+    "frappe-ui": "0.1.261",
+    "vue": "3.5.32",
+    "vue-router": "4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "5.2.4",
+    "autoprefixer": "10.5.0",
+    "postcss": "8.5.9",
+    "tailwindcss": "3.4.19",
+    "vite": "5.4.21"
+  }
+}

@@ -31,3 +31,16 @@ Pre-commit is configured to use the following tools for checking and formatting 
 ### License
 
 mit
+
+## Class Capacity app (`/class-capacity`)
+
+Installable mobile web app (PWA) to see each classroom's benches, how many students sit at
+2 or 4 per bench, and which standard / batch / gender uses the room on which days and times
+(individual or combined classes).
+
+- **Roles:** `Class Capacity Manager` adds and changes rooms and classes; `Class Capacity User` can only view. System Manager can do everything.
+- **Student counts** come live from the tuition site (`bbacademy`) through
+  `bb_tution_management.bb_academy.data_api.get_student_counts` (counts only, no names).
+  Set the URL / API key / secret in **Class Capacity Settings** (prefilled from Inventory Settings on install).
+- **Frontend:** `cd frontend && yarn install && yarn build`. Icons: `../../env/bin/python frontend/scripts/make_icons.py`.
+- **Tests:** `../../env/bin/python -m unittest bb_classcapacity.tests.test_capacity`

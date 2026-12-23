@@ -5,6 +5,23 @@ app_description = "This App Is used to Track How Many students in the class"
 app_email = "vijaymaharajan38@gmail.com"
 app_license = "mit"
 
+add_to_apps_screen = [
+	{
+		"name": "bb_classcapacity",
+		"logo": "/assets/bb_classcapacity/pwa/icon.svg",
+		"title": "Class Capacity",
+		"route": "/class-capacity",
+		"has_permission": "bb_classcapacity.access.check_app_permission",
+	}
+]
+
+website_route_rules = [
+	{"from_route": "/class-capacity/<path:app_path>", "to_route": "class-capacity"},
+]
+
+after_install = "bb_classcapacity.setup.install.after_install"
+after_migrate = "bb_classcapacity.setup.install.after_migrate"
+
 # Apps
 # ------------------
 

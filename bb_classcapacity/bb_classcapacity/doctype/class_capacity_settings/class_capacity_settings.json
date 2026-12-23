@@ -1,0 +1,77 @@
+{
+ "doctype": "DocType",
+ "name": "Class Capacity Settings",
+ "module": "BB ClassCapacity",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "creation": "2026-12-11 10:00:00.000000",
+ "modified": "2026-12-11 10:00:00.000000",
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "actions": [],
+ "links": [],
+ "row_format": "Dynamic",
+ "index_web_pages_for_search": 0,
+ "field_order": [
+  "student_source_section",
+  "student_source_url",
+  "student_api_key",
+  "student_api_secret",
+  "cache_minutes"
+ ],
+ "fields": [
+  {
+   "fieldname": "student_source_section",
+   "fieldtype": "Section Break",
+   "label": "Student Source",
+   "description": "Student counts are read from the tuition site (bb_tution_management) using the API key of a user who can read Students."
+  },
+  {
+   "fieldname": "student_source_url",
+   "fieldtype": "Data",
+   "label": "Tuition Site URL",
+   "default": "https://bbacademy.dreamtechsolution.com",
+   "options": "URL"
+  },
+  {
+   "fieldname": "student_api_key",
+   "fieldtype": "Data",
+   "label": "API Key"
+  },
+  {
+   "fieldname": "student_api_secret",
+   "fieldtype": "Password",
+   "label": "API Secret"
+  },
+  {
+   "fieldname": "cache_minutes",
+   "fieldtype": "Int",
+   "label": "Keep Counts For (Minutes)",
+   "default": "10",
+   "non_negative": 1,
+   "description": "Counts are re-read from the tuition site after this many minutes. The app's Refresh button reads them at once."
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Class Capacity Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "print": 1
+  }
+ ],
+ "issingle": 1
+}

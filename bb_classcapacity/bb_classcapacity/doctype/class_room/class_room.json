@@ -1,0 +1,166 @@
+{
+ "doctype": "DocType",
+ "name": "Class Room",
+ "module": "BB ClassCapacity",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "creation": "2026-12-11 10:00:00.000000",
+ "modified": "2026-12-15 19:00:00.000000",
+ "engine": "InnoDB",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "actions": [],
+ "links": [],
+ "row_format": "Dynamic",
+ "index_web_pages_for_search": 0,
+ "field_order": [
+  "room_name",
+  "location",
+  "column_break_1",
+  "is_active",
+  "section_break_benches",
+  "short_benches",
+  "long_benches",
+  "extra_benches",
+  "column_break_2",
+  "total_benches",
+  "seats",
+  "extra_seats",
+  "section_break_notes",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "room_name",
+   "fieldtype": "Data",
+   "label": "Room Name",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1,
+   "description": "For example: Room 1, Hall A, First Floor Lab"
+  },
+  {
+   "fieldname": "location",
+   "fieldtype": "Data",
+   "label": "Floor / Location",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "default": "1",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "section_break_benches",
+   "fieldtype": "Section Break",
+   "label": "Benches & Seats",
+   "description": "Seat counts set by management: a short bench seats 2, a long bench seats 3."
+  },
+  {
+   "fieldname": "short_benches",
+   "fieldtype": "Int",
+   "label": "Short Benches (2 seats)",
+   "non_negative": 1,
+   "default": "0"
+  },
+  {
+   "fieldname": "long_benches",
+   "fieldtype": "Int",
+   "label": "Long Benches (3 seats)",
+   "non_negative": 1,
+   "default": "0"
+  },
+  {
+   "fieldname": "extra_benches",
+   "fieldtype": "Int",
+   "label": "Extra Benches (2 seats)",
+   "non_negative": 1,
+   "default": "0",
+   "description": "Short benches kept aside, used only when the regular seats run out."
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_benches",
+   "fieldtype": "Int",
+   "label": "Total Benches",
+   "read_only": 1,
+   "in_list_view": 1,
+   "default": "0"
+  },
+  {
+   "fieldname": "seats",
+   "fieldtype": "Int",
+   "label": "Total Seats",
+   "read_only": 1,
+   "in_list_view": 1,
+   "bold": 1,
+   "default": "0"
+  },
+  {
+   "fieldname": "extra_seats",
+   "fieldtype": "Int",
+   "label": "Extra Seats",
+   "read_only": 1,
+   "default": "0"
+  },
+  {
+   "fieldname": "section_break_notes",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Class Capacity Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Class Capacity User",
+   "read": 1,
+   "report": 1,
+   "print": 1
+  }
+ ],
+ "autoname": "field:room_name",
+ "naming_rule": "By fieldname",
+ "title_field": "room_name",
+ "show_title_field_in_link": 0,
+ "search_fields": "location",
+ "quick_entry": 1,
+ "track_changes": 1,
+ "allow_rename": 1
+}
